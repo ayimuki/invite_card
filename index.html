@@ -149,13 +149,25 @@ body{font-family:MaruBuri,'Noto Serif KR','Batang',serif;word-break:keep-all}h1{
   content: '';
 }
 
-#cover > small {
-  color: #e4c688;
+#cover h1 {
+  margin: 0;
+  color: #f8efdc;
+  font: italic 400 clamp(43px, 12vw, 66px)/1.05 Georgia, serif;
+  letter-spacing: -0.035em;
 }
 
-#cover h1 {
+#cover .cover-subtitle {
   margin: 12px 0 0;
-  font-size: clamp(26px, 8vw, 38px);
+  color: #f8efdc;
+  font: 400 clamp(12px, 3.75vw, 16px)/1.5 Georgia, serif;
+  letter-spacing: 0.07em;
+}
+
+#cover .cover-date {
+  margin: 10px 0 0;
+  color: #e4c688;
+  font: 400 14px/1.5 Georgia, serif;
+  letter-spacing: 0.06em;
 }
 
 .cover-ornament {
@@ -209,7 +221,11 @@ body{font-family:MaruBuri,'Noto Serif KR','Batang',serif;word-break:keep-all}h1{
 }
 </style>
 </head>
-<body><main><section id="cover"><small>DECEMBER · 2026</small><h1>2026 베타반 송년회</h1><span class="cover-ornament" aria-hidden="true">✦</span><button type="button" class="envelope" aria-labelledby="envelope-hint" aria-controls="invite">
+<body><main><section id="cover">
+  <h1>Beta Class</h1>
+  <p class="cover-subtitle">Year-End Party Invitation</p>
+  <span class="cover-ornament" aria-hidden="true">✦</span>
+  <p class="cover-date"><time datetime="2026-12-12">December 12, 2026</time></p><button type="button" class="envelope" aria-labelledby="envelope-hint" aria-controls="invite">
   <span class="envelope__letter" aria-hidden="true"></span>
   <span class="envelope__front" aria-hidden="true"></span>
   <span class="envelope__flap" aria-hidden="true"><span class="seal">♥</span></span>
